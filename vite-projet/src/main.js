@@ -1,15 +1,12 @@
 import './style.css'
-import javascriptLogo from './javascript.svg'
-import viteLogo from '/vite.svg'
-import { setupCounter } from './counter.js'
 
 document.querySelector('#app').innerHTML = `
-  <div>
-    <h1>Vite + JavaScript</h1>
-    <div class="card">
-      <button id="counter" type="button"></button>
-    </div>  
-  </div>
+  
+    <header>
+      <span>Vite + Vanilla JS</span>
+    </header>
+    <h1>Main content</h1>
+  
 `
 
 setupCounter(document.querySelector('#counter'))
